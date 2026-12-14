@@ -34,27 +34,4 @@ Have an idea, bug report, or suggestion? Feel free to open an entry on [GitHub I
 
 ---
 
-## 🚧 Planned Next (Near-Term)
-
-- **Interactive Maps & Daily/Weekly Challenges *(Inspired by `fo76challenges.com`)*:**
-  - **Mappalachia Integration:** Link interactive Fallout 76 maps directly from Minerva's active sale locations and future utility pages to highlight exact spawn spots for vendors, items, and enemies.
-  - **Daily & Weekly Challenges Tracker:** Surface community Daily & Weekly S.C.O.R.E. challenge guides (powered by *snooptodd*) paired with map spawn lookups.
-- **Atomic Shop Daily Freebies Tracking:** Dedicated spotlight for today's free Atomic Shop items alongside active discounts.
-- **WTB Wishlist & Automated Match Alerts:** Save desired "Want To Buy" items, rolls, and budgets to get alerted when matching community posts appear.
-- **Beginner-Friendly PC Game Mods Guide:** Practical walkthrough covering popular Fallout 76 QoL and inventory extraction mods (including *Invent-O-Matic-Stash (Unofficial)*).
-- **Client-Side Browser OCR *(In Exploration)*:** Optional browser-side JS/WebAssembly OCR to handle screenshot scanning completely on-device.
-
----
-
-## 🔭 Longer-Term Ideas
-
-- **Terminal76 Discord User-Installable App *(100% ToS-Compliant, No Server-Admin Setup Needed)*:**
-  - Personal-account Discord User App installable by any player across any FO76 server or DM:
-    - `/price <item> [PC|PS|XB]` for instant 90-day Median / Min-Max / Sell Ratio cards.
-    - Right-click Message Context Menu (`Apps → Log to My Stash Tracker`) to log completed Discord trades straight into your personal Trade Tracker.
-- **Fallout 76 Builds & Synergy Generator:**
-  - Interactive loadout builder covering weapons, armor, power armor, 1★-4★ legendary mods, perk cards, and mutations that recommends optimized synergies and explains *why* each piece works together.
-
----
-
 *Disclaimer: Terminal76.trade is an independent, unofficial fan project licensed under the [MIT License](https://github.com/chipnstein/chips-fo76-market-terminal/blob/main/LICENSE) and is not affiliated with Bethesda Softworks, ZeniMax Media, Microsoft, or r/Market76 moderators. Extracted Fallout Wiki data retains its [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) license.*
